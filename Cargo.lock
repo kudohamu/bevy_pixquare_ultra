@@ -4434,9 +4434,9 @@ dependencies = [
 
 [[package]]
 name = "pixquare-io"
-version = "0.2.0"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "08b688b3df77e08098cdcfb27daa479b49a80b8be47a7cdaa8af55f0d5fb10d6"
+checksum = "84d6188e850a96f1820b36133e7757021372c56cd7b6eafc513d9f08b7534fd1"
 dependencies = [
  "flate2",
  "half",
