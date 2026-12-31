@@ -23,7 +23,7 @@ This plugin is heavily inspired by [bevy_aseprite_ultra](https://github.com/Lomm
 ```toml
 # Cargo.toml
 [dependencies]
-bevy_pixquare_ultra = "0.3.0"
+bevy_pixquare_ultra = "0.3.1"
 ```
 
 The following is a minimal example.
